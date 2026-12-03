@@ -25,4 +25,16 @@ public class Site implements Serializable {
     public String getCategorie() { return categorie; }
     public double getLatitude() { return latitude; }
     public double getLongitude() { return longitude; }
+    private int[] gallery;
+
+    public int[] getGallery() {
+        if (gallery == null || gallery.length == 0) {
+            return new int[]{};
+        }
+        return gallery;
+    }
+
+    public void setGallery(int[] gallery) {
+        this.gallery = gallery;
+    }
 }

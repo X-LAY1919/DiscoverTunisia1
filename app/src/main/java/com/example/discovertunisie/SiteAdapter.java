@@ -45,7 +45,13 @@ public class SiteAdapter extends RecyclerView.Adapter<SiteAdapter.SiteViewHolder
 
         holder.itemView.setOnClickListener(v ->
                 Toast.makeText(v.getContext(), s.getNom(), Toast.LENGTH_SHORT).show());
+        holder.itemView.setOnClickListener(v -> {
+            android.content.Intent i = new android.content.Intent(v.getContext(), SiteDetailActivity.class);
+            i.putExtra("position", position);
+            v.getContext().startActivity(i);
+        });
     }
+
 
     @Override
     public int getItemCount() {
