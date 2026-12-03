@@ -1,4 +1,9 @@
 package com.example.discovertunisie;
 
-public class FavorisFragment {
+import androidx.fragment.app.Fragment;
+
+public class FavorisFragment extends Fragment {
+    public FavorisFragment() {
+        super(R.layout.fragment_favoris);
+    }
 }

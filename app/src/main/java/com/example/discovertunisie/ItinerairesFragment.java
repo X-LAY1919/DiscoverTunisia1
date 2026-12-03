@@ -1,4 +1,9 @@
 package com.example.discovertunisie;
 
-public class ItinerairesFragment {
+import androidx.fragment.app.Fragment;
+
+public class ItinerairesFragment extends Fragment {
+    public ItinerairesFragment() {
+        super(R.layout.fragment_itineraires);
+    }
 }
